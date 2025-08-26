@@ -1,0 +1,8 @@
+id = "react-typescript-snippets"
+name = "React Typescript Snippets"
+version = "0.0.0"
+schema_version = 1
+authors = ["Kanishk Kumar"]
+description = "A collection of useful React + TypeScript snippets to speed up your development."
+repository = "https://github.com/kanishk-8/zed-extension"
+snippets = "./snippets/tsx.json"
